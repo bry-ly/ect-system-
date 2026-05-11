@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "skills": {
+    "add-guard-protection": {
+      "source": "arcjet/skills",
+      "sourceType": "github",
+      "skillPath": "add-guard-protection/SKILL.md",
+      "computedHash": "230b37897ea67990a2a4f64be7626e6dbd11afdd0219c54908167e61d7786c3a"
+    },
+    "add-request-protection": {
+      "source": "arcjet/skills",
+      "sourceType": "github",
+      "skillPath": "add-request-protection/SKILL.md",
+      "computedHash": "60a5287b60b399b0d709c83aa3481ee2b2d3ce831342d1f9912d4535071b918d"
+    },
+    "excel-automation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "skillPath": "excel-automation/SKILL.md",
+      "computedHash": "cfca335f10ee2f1c3afe3fceacc8c0a95af657abae1b9bba0c8320865d437043"
+    },
+    "frontend-design": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "computedHash": "516bd2154eb843a8240e43d5b285229129853114ad7075a5e141e1c08e408c84"
+    },
+    "shadcn": {
+      "source": "shadcn/ui",
+      "sourceType": "github",
+      "skillPath": "skills/shadcn/SKILL.md",
+      "computedHash": "f0fdd03f4755cbb3b57e20fe6fd4a97c00d34e6780187b6559316986e8d848db"
+    },
+    "vercel-composition-patterns": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/composition-patterns/SKILL.md",
+      "computedHash": "575757e3e25761c8c562d6e395d29f0b76c98b1273c0bd72d88e6ab1bc9c7d42"
+    },
+    "vercel-react-best-practices": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "computedHash": "ca7b0c0c6e5f2750043f7f0cd72d16ac4e2abc48f9b5500d047a4b77a2506212"
+    },
+    "vercel-react-view-transitions": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/react-view-transitions/SKILL.md",
+      "computedHash": "c8952fc9127fa0564d0cb71dccb4215a5608ac933b5831104f09173a97a46f85"
+    },
+    "xlsx-manipulation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "skillPath": "xlsx-manipulation/SKILL.md",
+      "computedHash": "3ee916c719e3afafd8a4a820682be6b5dc1457d67854ceb37ce1bfe4bdc96fba"
+    }
+  }
+}
